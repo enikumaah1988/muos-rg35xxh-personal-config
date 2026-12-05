@@ -1,0 +1,26 @@
+﻿id,key,profile_label,arrangement_family,navigation,layout_options,source
+0,theme,Original,theme,テーマ依存,,https://github.com/MustardOS/frontend/blob/47526082/common/ui/nav/menu_style.c
+1,list,List,list,上下,position glyph fit,https://github.com/MustardOS/frontend/blob/47526082/common/ui/nav/menu_style.c
+2,grid,Grid Rows,grid,方向に応じた位置探索,size spacing names text namex namey nameangle namebg namewidth radius glyphscale,https://github.com/MustardOS/frontend/blob/47526082/common/ui/nav/style/grid.c
+3,carousel,Carousel Flat,carousel,上・左は前、下・右は次,size spacing namex namey nameangle namebg namewidth radius glyphscale,https://github.com/MustardOS/frontend/blob/47526082/common/ui/nav/style/carousel.c
+4,coverflow,Carousel Tilted,carousel,上・左は前、下・右は次,size spacing tilt names text namex namey nameangle namebg namewidth radius glyphscale,https://github.com/MustardOS/frontend/blob/47526082/common/ui/nav/style/coverflow.c
+5,bubbles,Bubbles,bubbles,方向に応じた位置探索,size swell namex namey nameangle namebg namewidth radius glyphscale,https://github.com/MustardOS/frontend/blob/47526082/common/ui/nav/style/bubbles.c
+6,orbit,Orbit,orbit,上・左は前、下・右は次,size spacing tilt namex namey nameangle namebg namewidth radius glyphscale,https://github.com/MustardOS/frontend/blob/47526082/common/ui/nav/style/orbit.c
+7,dial,Fan (legacy alias),fan,上・左は前、下・右は次,size spacing tilt namex namey nameangle namebg namewidth radius glyphscale,https://github.com/MustardOS/frontend/blob/47526082/common/ui/nav/style/fan.c
+8,stack,Card Stack,stack,上・左は前、下・右は次,size position pile namex namey nameangle namebg namewidth radius glyphscale,https://github.com/MustardOS/frontend/blob/47526082/common/ui/nav/style/stack.c
+9,clock,Clock,clock,上・左は前、下・右は次,size spacing swell namex namey nameangle namebg namewidth radius glyphscale,https://github.com/MustardOS/frontend/blob/47526082/common/ui/nav/style/clock.c
+10,rolodex,Rolodex,rolodex,上・左は前、下・右は次,size tilt position namex namey nameangle namebg namewidth radius glyphscale,https://github.com/MustardOS/frontend/blob/47526082/common/ui/nav/style/rolodex.c
+11,dock,Dock Bottom,dock,上・左は前、下・右は次,size spacing namex namey nameangle namebg namewidth radius glyphscale,https://github.com/MustardOS/frontend/blob/47526082/common/ui/nav/style/dock.c
+12,fan,Fan,fan,上・左は前、下・右は次,size spacing tilt namex namey nameangle namebg namewidth radius glyphscale,https://github.com/MustardOS/frontend/blob/47526082/common/ui/nav/style/fan.c
+13,zigzag,Grid Staggered,grid,方向に応じた位置探索,size spacing names text namex namey nameangle namebg namewidth radius glyphscale,https://github.com/MustardOS/frontend/blob/47526082/common/ui/nav/style/zigzag.c
+14,tiles,Tiles,tiles,方向に応じた位置探索,spacing namex namey nameangle namebg namewidth radius glyphscale,https://github.com/MustardOS/frontend/blob/47526082/common/ui/nav/style/tiles.c
+15,sidebar,Sidebar Side,sidebar,上・左は前、下・右は次,size position namex namey nameangle namebg namewidth radius glyphscale,https://github.com/MustardOS/frontend/blob/47526082/common/ui/nav/style/sidebar.c
+16,fluent,Fluent Blocks,fluent,方向に応じた位置探索,spacing large radius glyphscale,https://github.com/MustardOS/frontend/blob/47526082/common/ui/nav/style/fluent.c
+17,spotlight,Carousel Spotlight,carousel,上・左は前、下・右は次,size spacing names text namex namey nameangle namebg namewidth radius glyphscale,https://github.com/MustardOS/frontend/blob/47526082/common/ui/nav/style/spotlight.c
+18,banners,Banners,banners,上・左は前、下・右は次,size tilt position radius glyphscale,https://github.com/MustardOS/frontend/blob/47526082/common/ui/nav/style/banners.c
+19,crossbar,Dock Top,dock,上・左は前、下・右は次,size spacing position names text namex namey nameangle namebg namewidth radius glyphscale,https://github.com/MustardOS/frontend/blob/47526082/common/ui/nav/style/crossbar.c
+20,desktop,Desktop,desktop,方向に応じた位置探索,size position names text namex namey nameangle namebg namewidth radius glyphscale,https://github.com/MustardOS/frontend/blob/47526082/common/ui/nav/style/desktop.c
+21,tabbar,Sidebar Top,sidebar,上・左は前、下・右は次,size namex namey nameangle namebg namewidth radius glyphscale,https://github.com/MustardOS/frontend/blob/47526082/common/ui/nav/style/tabbar.c
+22,paged,Grid Pages,grid,左右・ページ切替,size spacing names text namex namey nameangle namebg namewidth radius glyphscale,https://github.com/MustardOS/frontend/blob/47526082/common/ui/nav/style/paged.c
+23,slices,Slices,slices,上・左は前、下・右は次,focus gap slant slicetext textx texty textangle textbg text,https://github.com/MustardOS/frontend/blob/47526082/common/ui/nav/style/slices.c
+24,mascot,Fluent Mascot,fluent,方向に応じた位置探索,size spacing perch mascotscale bounce names text namex namey nameangle namebg namewidth radius glyphscale,https://github.com/MustardOS/frontend/blob/47526082/common/ui/nav/style/mascot.c
