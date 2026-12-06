@@ -12,6 +12,8 @@ Andromeda 2606.0のFriendly Folderを使う共有設定です。採用するとR
 
 ## オフライン作業コピーへの適用・復元
 
+Python 3.12以降が必要です。
+
 1. 稼働環境の探索順から有効な `folder.json` を特定し、PC上の別ディレクトリへコピーします。共有ファイルが存在しない場合は同梱版をコピーします。実フォルダー名を読み取りで確認し、PC上の `confirmed.txt` に一行ずつ転記します。名前一覧はGitHubに登録しません。
 2. [設定例](../examples/abbreviations.example.json)を私用の `my-overrides.json` へコピーし、確認済みかつ既存定義にあるキーだけを残します。
 3. `python tools/friendly-folders.py plan <offline>/folder.json --overrides my-overrides.json --confirmed confirmed.txt` で対象キーの差分と現在・変更後のSHA-256を確認します。planは読み取りのみです。
