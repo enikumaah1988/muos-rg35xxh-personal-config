@@ -29,3 +29,9 @@ applyは変更前の `folder.json.before-abbreviations` と `folder.json.abbrevi
 ## 静的検証結果
 
 `python tools/test-friendly-folders.py` の10テストがPASSしました。対象キー限定、dry-run、元ファイルのバイト一致復元、既存サイドカーを保持、保全ファイル改変、記録不一致、適用後の別編集、ルート逸脱、リンク／ジャンクション検出分岐、重複、適用前ハッシュ不一致を含みます。実リンク作成が検証環境で拒否されたため、リンク／ジャンクションはOS検出結果を模擬したテストです。端末のフォルダー名と実機適用は今回未確認です。
+
+## レビュー台帳
+
+| 対象 | 対応 | 状態 |
+| --- | --- | --- |
+| [安全性追加修正](https://github.com/enikumaah1988/muos-rg35xxh-personal-config/pull/1#issuecomment-7456831078) | [`3710e3001710`](https://github.com/enikumaah1988/muos-rg35xxh-personal-config/commit/3710e30017106adc3734d57474672831a3c7b751) | 異常系を含む10件PASS・再レビュー待ち・端末未適用 |
