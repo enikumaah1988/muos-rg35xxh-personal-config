@@ -6,6 +6,7 @@
 
 - [ローカルCodex向け実機棚卸し手順](docs/local-inventory.md)
 - [調査資料の索引](docs/research/README.md)
+- [現行SD1・SD2の保全とRETRO検証手順](docs/device-verification-checklist.md)
 
 実機から得た設定を追加する前に、値とファイル名に含まれる個人情報を確認してください。
 
@@ -14,3 +15,7 @@ GitHubでは開発資料と確認済みのソースをPublicで管理します�
 公開する端末資料は、公開可能な設定差分、環境構成、復元手順に限ります。
 
 [公開用の環境構成・設定差分・復元手順](docs/recovery.md)
+
+## 任意の機種名略称
+
+[Friendly Folderの設定パック](docs/friendly-folder-abbreviations.md)はオフライン作業コピー用です。端末に反映するとMONOなど他テーマにも同じ共有表示名が適用されます。既定では適用しません。
