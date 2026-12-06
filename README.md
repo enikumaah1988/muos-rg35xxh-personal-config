@@ -6,6 +6,7 @@
 
 - [ローカルCodex向け実機棚卸し手順](docs/local-inventory.md)
 - [調査資料の索引](docs/research/README.md)
+- [現行SD1・SD2の保全とRETRO検証手順](docs/device-verification-checklist.md)
 
 実機から得た設定を追加する前に、値とファイル名に含まれる個人情報を確認してください。
 
