@@ -35,6 +35,11 @@
 
 完全イメージは取得していない。カード故障、パーティション表・ファイルシステム全体の破損、影響範囲外への波及に対して、検証前の媒体全体を復旧できる保証はない。通常版の選択以降は実機で別途記録する。
 
+## 第1回実機検証後の保全・復元
+
+共有BMP 2件は照合済みのバックアップから復元し、両方とも元のSHA-256・root:root・0755を確認した。MONOでの再起動・電源オフ後の表示とハッシュは追加確認中。共有Catalogueの未記録PNG 2件は読み取り専用でローカルに別途保全し、生成元は未確定。起動画面付き版は保留。 [RETROの問題調査と再開条件](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/blob/implementation-preparation/docs/first-run-follow-up.md)
+
+
 ## 通常版の検証後に確認した復元状態
 
 SD2へ通常版167件を配置し、実機で選択を確認した。既存の電源確認省略設定により決定1回で終了し、電源再投入後にUSBを抜き差ししてADBを再接続した。SD1の共有BMP 2件はAndromeda既定画像に変わり、MONO Fixed 640 Testを再選択しても直後は元に戻らなかった。SD2の既存共有Catalogue 1,275件とROM 6件はハッシュ一致。共有Catalogueに追加で見つかったPNG 2件の経緯は未確定のため、端末への書き込みを中断した。共有BMPの退避は照合済みであり、実ファイルへの復元は未実施。起動画面付き版は保留する。[画面別結果と残課題](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/blob/implementation-preparation/docs/device-validation.md)
