@@ -35,6 +35,10 @@
 
 完全イメージは取得していない。カード故障、パーティション表・ファイルシステム全体の破損、影響範囲外への波及に対して、検証前の媒体全体を復旧できる保証はない。通常版の選択以降は実機で別途記録する。
 
+## 第2回の作業状況
+
+ユーザーが選択した現行 `MONO` を切り戻し基準とする。前回の再起動後は両BMPがバックアップと一致した。USBを外した状態で通常版候補のフッター2設定と静的監査を完了した。第2回の実機適用・15画面・終了と充電の目視・切り戻しは未実施。共有Catalogueに保全した2件は維持し、新たな予期しない変化があれば中断する。[第2回作業記録と全15画面台帳](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/blob/implementation-preparation/docs/second-run-device.md)
+
 ## 第2回に向けた確認
 
 共有BMP 2件は再起動後に元のSHA-256と640×480の全RGB画素が一致した。標準処理の実行後、更新フラグは消費され、既定画像への置換は見られなかった。再起動後の選択名はMONO。終了後と停止中の充電表示は未確認。Catalogueの追加PNG 2件はローカルに保持し、生成元の未確定だけを理由に第2回検証を止めない。R11の一時設定と復元手順を継続する。 [第2回の検証準備](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/blob/implementation-preparation/docs/second-run-preparation.md)
