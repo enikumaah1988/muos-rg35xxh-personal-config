@@ -1,6 +1,6 @@
 # 現行SD1・SD2を使うテーマ検証と復元の手順
 
-対象はRG35XX H / Andromeda 2606.0（db2a3bd0）です。承認済みの現行SD1・SD2を使い、現行MONOを残してRETROを別テーマとして追加します。RETROの検証候補は基準HEAD `c98ee814541ab816ef1628d747ab560ec2a7cff2` です。[RETROの実機検証項目](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/blob/implementation-preparation/docs/device-validation.md) · [候補パッケージのSHA-256](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/blob/implementation-preparation/docs/release-package-manifest.json)
+対象はRG35XX H / Andromeda 2606.0（db2a3bd0）です。承認済みの現行SD1・SD2を使い、現行MONOを残してRETROを別テーマとして追加します。第2回は下記の最新SHA-256台帳の通常版を使用します。切り戻し先はユーザーが選択した現行 `MONO` です。第1回の基準HEADは `c98ee814541ab816ef1628d747ab560ec2a7cff2` でした。[RETROの実機検証項目](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/blob/implementation-preparation/docs/device-validation.md) · [候補パッケージのSHA-256](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/blob/implementation-preparation/docs/release-package-manifest.json)
 
 ## 読み取り専用で照合・保全
 
